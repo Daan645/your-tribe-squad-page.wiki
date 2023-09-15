@@ -10,4 +10,5 @@ Breakdown Schetsen Voor Mobiel en Desktop:
 
 ![WhatsApp Image 2023-09-15 at 10 09 07](https://github.com/Daan645/your-tribe-squad-page/assets/54812898/87e1a002-b3b6-4847-9d29-dd04b923386e)
 
-![IMG_0669 2](https://github.com/Daan645/your-tribe-squad-page/assets/144009552/3bea5317-2c67-4e72-bd43-d2eda4bce58f)
+
+![IMG_0669 2](https://github.com/Daan645/your-tribe-squad-page/assets/144009552/e9399829-89cf-402c-9b84-8ca09ec6bfc2)
