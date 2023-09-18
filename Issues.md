@@ -1,0 +1,1 @@
+Naar aanleiding van de issues heb ik mijn divs naar sections veranderd zodat dit duidelijker is in de code.
