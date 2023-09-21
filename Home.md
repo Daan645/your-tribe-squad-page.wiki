@@ -4,6 +4,9 @@ Hier vind je alle documentatie over ons project!
 
 ## Teamwork
 We hebben voor dat we aan het project begonnen een team canvas opgesteld waarbij iedereen hun doelen heeft beschreven maar ook alle rollen in heeft beschreven
+[Team Canvas 1.0 - CSS-Selectors - Basic (2).pdf](https://github.com/Daan645/your-tribe-squad-page/files/12693084/Team.Canvas.1.0.-.CSS-Selectors.-.Basic.2.pdf)
+
+
 
 
 ## Inspiratie
