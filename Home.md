@@ -21,7 +21,7 @@ Zie: <li><a href="https://github.com/Daan645/your-tribe-squad-page/wiki/Schetsen
 ## Bouwen en testen
 Het bouwen van de website verliep erg goed hadden alleen achteraf onze css code wel wat beter willen ordenen maar dat is een aandachts punt voor de volgende keer, Ook kwamen wij erachter dat de layout die wij hadden gemaakt met flexbox net niet lekker werkte voor kleinere schermen daarom hebben wij de site opnieuw gebouwd met grid en mediaqueries waardoor deze nu ook soepel en goed loopt op alle platformen!
 
-# Issues
+## Issues
 ![image](https://github.com/Daan645/your-tribe-squad-page/assets/54812898/6c16294c-b6cb-4c2a-b500-d4629ae16abe)
 
 ## Veranderingen
