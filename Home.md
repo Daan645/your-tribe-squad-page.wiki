@@ -2,8 +2,14 @@
 
 Hier vind je alle documentatie over ons project!
 
+##Teamwork
+We hebben voor dat we aan het project begonnen een team canvas opgesteld waarbij iedereen hun doelen heeft beschreven maar ook alle rollen in heeft beschreven
+
+
 ##Inspiratie
-Aan het begin van ons project hebben we gezamelijk met de hele klas inspiratie opgezocht uiteindelijk zijn we meet een volledig eigen ontwerp gekomen de bubbel site!
+Aan het begin van ons project hebben we gezamelijk met de hele klas inspiratie opgezocht uiteindelijk zijn we meet een volledig eigen ontwerp gekomen de bubbel site
+[Team Canvas 1.0 - CSS-Selectors - Basic (2).pdf](https://github.com/Daan645/your-tribe-squad-page/files/12693080/Team.Canvas.1.0.-.CSS-Selectors.-.Basic.2.pdf)
+!
 
 ##Schetsen
 Voor we begonnen met bouwen hebben we eerst meerdere schetsen gemaakt zodat we een goed beeld kregen wat we moesten gaan bouwen.
@@ -29,6 +35,9 @@ Begonnen met de mobiele versie.
 
 
 ## Kampvuursessie
+
+##Teamwork
+We hebben b
   
  
 
