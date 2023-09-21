@@ -22,7 +22,7 @@ We hebben onze site gebouwd met html en css we hebben veel geleerd over schone h
 
 ## Maakt aangeboden en zelf gevonden materie eigen, gebruikt dit bij eertaken, deelt ervaring binnen de squad en leert van anderen
 
-Wij hebben veel op codepen en youtube geken voor animaties en tips over html en css degene die ons erg heeft geholpen voor het bouwen van onze website is <a href="https://codepen.io/jackrabbitdesign/pen/eGJGVZ">deze code</a> hiermee hebben we erg veel over grid geleerd en zelfs onze site responsive mee kunnen maken. Ook hebben wij bij klasgenoten gekeken en met 2e jaars gepraat voor verbeteringen. Wij hebben van hun issues gekregen die we hebben opgelost, een groot punt bij ons was dat we veel divs gebruikten waardoor onze html te onduidelijk werd. deze issues hebben we vervolgens opgelost door het gebruik van articles en sections!
+Wij hebben veel op codepen en youtube geken voor animaties en tips over html en css degene die ons erg heeft geholpen voor het bouwen van onze website is <a href="https://codepen.io/jackrabbitdesign/pen/eGJGVZ">deze code</a> hiermee hebben we erg veel over grid geleerd en zelfs onze site responsive mee kunnen maken. Ook hebben wij bij klasgenoten gekeken en met 2e jaars gepraat voor verbeteringen. Wij hebben van hun issues gekregen die we hebben opgelost, een groot punt bij ons was dat we veel divs gebruikten waardoor onze html te onduidelijk werd. deze issues hebben we vervolgens opgelost door het gebruik van articles en sections! De issues en de aanpassingen aan de hand van de issues kun je <a href="https://github.com/Daan645/your-tribe-squad-page/wiki/Issues">Hier</a> bekijken.
 
 
 
