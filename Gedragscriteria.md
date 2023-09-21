@@ -8,5 +8,5 @@ Binnen het team gingen we erg goed met elkaar om en respecteerde we elkaar
 
 ##Schetst om gedachte en processen te verkennen, abstracte begrippen over te brengen en oplossingsrichting inzichtelijk te maken
 
-Wij als team hebben meerdere shcetsen gemaakt van onze site om ons doel duidelijk te maken
+Wij als team hebben meerdere shcetsen gemaakt van onze site om ons doel duidelijk te maken zie <a href="https://github.com/Daan645/your-tribe-squad-page/wiki/Schetsen">Schetsen</a>
 
