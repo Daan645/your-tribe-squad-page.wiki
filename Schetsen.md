@@ -1,4 +1,4 @@
-Eerste Schetsen:
+Eerste brainstorm sessie met schetsen hierbij wouden we ideen opwekken door zoveel mogelijk verschillende schetsen te maken:
 ![IMG_1870](https://github.com/Daan645/your-tribe-squad-page/assets/97727264/9a41ffd1-be25-436e-9660-0b43810804a2)
 
 Tweede Schets:
