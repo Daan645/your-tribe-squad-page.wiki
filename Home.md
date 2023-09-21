@@ -38,17 +38,12 @@ Begonnen met de mobiele versie.
 
 
 ## Kampvuursessie
+We hebben een kampvuur sessie gehouden om te reflecteren hoe het ging en eigenlijk zaten we zonder te overleggen allemaal op een lijn kwa wat er beter kon en goed ging.
+![image](https://github.com/Daan645/your-tribe-squad-page/assets/54812898/82cc2492-1383-4d57-98aa-a954e46d1b8d)
 
-##Teamwork
-We hebben b
   
  
 
 
-## Legenda:
-<ul>
-<li><a href="https://github.com/Daan645/your-tribe-squad-page/wiki/Gedragscriteria">Gedragscriteria</a></li>
-<li><a href="https://github.com/Daan645/your-tribe-squad-page/wiki/Issues">Issues</a></li>
 
-</ul>
 
